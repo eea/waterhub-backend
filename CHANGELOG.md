@@ -1,6 +1,15 @@
 # Changelog
 
 
+## [6.1.7-5](https://github.com/eea/waterhub-backend/releases/tag/6.1.7-5) - 2026-12-22T18:34:33Z
+
+### Internal
+
+- chore: build and push amd64+arm64 images from Jenkins on one agent
+
+One docker agent for the whole job, no Rancher 1 upgrade stage, and the
+devel image (when DEVEL_IMAGE is set) pushed multi-arch as :latest. - [valentinab25 -  [`e872617`](https://github.com/eea/waterhub-backend/commit/e872617b87ec1dc7bd227f5eef2b52e9a736215b)]
+
 ## [6.1.7-3](https://github.com/eea/waterhub-backend/releases/tag/6.1.7-3) - 2026-12-17T01:13:33Z
 
 ### Plone
