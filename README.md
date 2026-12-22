@@ -159,8 +159,9 @@ values that must be confirmed before enabling Jenkins publishing.
 
 ## Secret scanning
 
-The Betterleaks GitHub Action scans the current repository content on every
-push and pull request using `.gitleaks.toml`. When it finds a potential secret,
+The shared [EEA Betterleaks action](https://github.com/eea/github-actions/tree/main/betterleaks)
+scans the current repository content on every push, and every commit on every
+branch each Monday. When it finds a potential secret,
 the check fails and uploads a redacted `betterleaks-report` artifact.
 
 Optional failure emails require these repository or organization secrets:
