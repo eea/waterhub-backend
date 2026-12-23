@@ -1,6 +1,21 @@
 # Changelog
 
 
+## [6.1.7-6](https://github.com/eea/waterhub-backend/releases/tag/6.1.7-6) - 2026-12-23T01:30:09Z
+
+### Plone
+
+#### Upgrade [eeacms/plone-backend](https://github.com/eea/plone-backend): 6.1.7-3 ~ 6.1.7-4 
+
+##### eeacms/plone-backend:[6.1.7-4](https://github.com/eea/plone-backend/releases/tag/6.1.7-4)
+###### Internal
+
+- ci(betterleaks): use the shared EEA action and add a weekly history audit - [valentinab25 - [`a936721`](https://github.com/eea/plone-backend/commit/a9367219cf93758c8e87a1cc483427b1724c104f)]
+
+### Internal
+
+- ci(betterleaks): use the shared EEA action and add a weekly history audit - [valentinab25 -  [`478b17c`](https://github.com/eea/waterhub-backend/commit/478b17c9a5016b6e3e4a9daecde0a8b31faa7b28)]
+
 ## [6.1.7-5](https://github.com/eea/waterhub-backend/releases/tag/6.1.7-5) - 2026-12-22T18:34:33Z
 
 ### Internal
